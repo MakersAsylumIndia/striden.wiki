@@ -37,3 +37,17 @@ Worked on website design for the shoe interface
 Attempted to interface components (MPU 6050 gyroscope worked, but load cells failed)
 
 Workshop: Attended a sticker-making session and printed custom stickers for the shoe.
+
+# Day 4: Overcoming obstacles
+
+Teamwork session: Focused on testing components
+
+Fixed load cell issue!!
+
+Finished CAD models; mounting part for load cells
+
+Soldered all components to the zero PCB
+
+
+
+
