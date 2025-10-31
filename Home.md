@@ -48,6 +48,41 @@ Finished CAD models; mounting part for load cells
 
 Soldered all components to the zero PCB
 
+# Day 5: Testing Zero PCB
+
+Tested the all the components in the zero PCB to check if working
+
+Wrote calibration code for the load cell and got accurate values
+
+Got the yaw value using gyroscope but it fluctuates a bit
+
+# Day 6: CAD and Website
+
+Finished the CAD model for the sole with space for all the components
+
+Used laser cut foam to make the shoe
+
+Started working on the website design and connecting the Arduino Code to the website to transfer the data
+
+Finished the 90% of website 
+
+Finished assembly for one shoe
+
+# Day 7: Data Collection and presentation
+
+Finished assembly of both shoes
+
+Started collecting raw data from shoe while walking
+
+Used data to make algorithms to give analysis on walking form
+
+Implemented changes to website to contain these algorithms
+
+Prepared a pitch presentation for the product
+
+Finished Presentation
+
+
 
 
 
